@@ -1,0 +1,6 @@
+{
+  "name": "COLD MACARONY 3D",
+  "description": "3D first-person platformer featuring 5 industrial stages and a 70-heart Final Boss battle with diverse escalating attack patterns and custom boss music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
